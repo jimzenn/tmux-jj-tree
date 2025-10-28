@@ -9,7 +9,7 @@ A tmux plugin that displays a persistent bottom panel inside a tmux pane if the 
 1.  Add the plugin to your `~/.tmux.conf`:
 
     ```
-    set -g @plugin 'your-github-username/tmux-jujutsu'
+    set -g @plugin 'jimzenn/tmux-jujutsu'
     ```
 
 2.  Install the plugin by pressing `prefix + I`.
